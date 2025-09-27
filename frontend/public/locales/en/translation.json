@@ -1,0 +1,229 @@
+{
+  "slogan": "Clean water for everyone",
+  "nav": {
+    "about": "About",
+    "shop": "Aquabox Shop",
+    "career": "Career",
+    "product": "Product",
+    "blog": "Blog"
+  },
+  "footer": {
+    "navTitle": "Navigation",
+    "contact": "Contact",
+    "rights": "© 2025 AQUABOX. All rights reserved."
+  },
+  "hero": {
+    "badge": "Freshness of Tian Shan near your home",
+    "title": {
+      "line1": "The first in Uzbekistan",
+      "line2": "manufacturer of machines",
+      "line3": "for water purification"
+    },
+    "subtitle": "Low entry threshold into water vending business",
+    "button": "Learn more"
+  },
+  "info": {
+    "title": "Aquabox has been on the Uzbekistan market since 2017.",
+    "description": "With our company, many people across Uzbekistan have started their profitable water vending business. Start earning with us!"
+  },
+  "features": {
+    "title": "Why choose Aquabox",
+    "description": "Facts and figures proving the effectiveness of the Aquabox business.",
+    "marketFree": "Market still free",
+    "lowEntry": "Low entry threshold",
+    "works247": "Works 24/7 non-stop",
+    "yearlyIncome": "Profitability per year",
+    "avgMonthlyIncome": "Average monthly income",
+    "profit10Machines": "Profit from 10 machines",
+    "minContribution": "return on investment",
+    "creditInstallment": "Installment at 0%",
+    "creditSubtitle": "Favorable financing conditions",
+    "learnMore": "Learn more"
+  },
+  "reliability": {
+    "title": "Ensuring",
+    "highlight": "reliability",
+    "feature1": "Reliable assembly: in 7 years of operation, not a single machine has stopped working.",
+    "feature2": "The machine is made of proven materials. All parts are easily replaceable.",
+    "feature3": "We provide a 1-year warranty for each machine.",
+    "imageAlt": "Reliable assembly of Aquabox machine"
+  },
+  "howToStart": {
+    "title": "How to Start a Business with Us",
+    "step1": "Get a consultation",
+    "step2": "Sign the contract",
+    "step3": "Purchase the machine",
+    "step4": "Install the machine",
+    "step5": "Start earning profits",
+    "imageAlt": "Reliable assembly of Aquabox machine"
+  },
+  "support": {
+    "title1": "Continuous",
+    "title2": "business support",
+    "text1": "We will constantly monitor the",
+    "highlight1": "water quality",
+    "text1_cont": "in your machines, as well as promptly replace filters and provide maintenance.",
+    "text2": "Our service will help keep your machines in",
+    "highlight2": "perfect condition",
+    "text2_cont": "for many years."
+  },
+  "waterQuality": {
+    "title1": "High purification",
+    "title2": "efficiency",
+    "text1": "Coconut filters with an iodine value of 1000 mg/g represent a",
+    "highlight1": "high-quality product",
+    "text1_cont": "for the purification of liquids and gases.",
+    "text2": "This indicator testifies to the developed porous structure and excellent",
+    "highlight2": "adsorption properties",
+    "text2_cont": "of activated carbon obtained from coconut shells."
+  },
+  "team": {
+    "title1": "Our",
+    "title2": "team",
+    "description1": "At the heart of AQUABOX's success are our people. We are proud to have the best specialists in the industry, who are not just professionals but true enthusiasts of their craft.",
+    "highlight": "Our very friendly and cohesive team",
+    "description2": "is the main driving force that allows us to achieve incredible results.",
+    "button": "Join the Team"
+  },
+  "contact": {
+    "title": "Have any questions?",
+    "subtitle": "Request a free consultation",
+    "selectCategory": "Choose a category:",
+    "forClients": "For clients",
+    "forPartners": "For partners",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "city": "City",
+    "cityPlaceholder": "Tashkent",
+    "cityDefault": "Tashkent",
+    "phone": "Phone",
+    "phonePlaceholder": "XX XXX XX XX",
+    "comment": "Comment",
+    "commentPlaceholder": "Enter your comment",
+    "sendButton": "Send",
+    "successMessage": "Your message has been sent successfully ✅"
+  },
+  "articles": {
+    "sectionTitle": "Helpful Articles",
+    "viewAll": "View All",
+    "items": [
+      {
+        "date": "29.02.2025",
+        "title": "Benefits of Water from Aquabox Machine",
+        "excerpt": "Water from the Aquabox machine is a source of purity and freshness, helping maintain a healthy lifestyle. Thanks to special filtration and purification, Aquabox water is enriched with beneficial minerals and is perfect for daily consumption.",
+        "link": "#"
+      }
+    ]
+  },
+  "products": {
+    "rs27": {
+      "title": "Water Dispenser RS-27",
+      "year": "Year 2025",
+      "description": "Water dispensing and purification device in a vandal-proof case."
+    },
+    "rs28": {
+      "title": "Water Dispenser RS-28",
+      "year": "Year 2025",
+      "description": "Compact water vending machine with a closed purification system."
+    },
+    "buttonDetails": "Details"
+  },
+  "serviceProducts": {
+    "title": "Service Products",
+    "link": "View all →",
+    "productName": "Aquabox-2024",
+    "description": "Smart water vending machine — an automated device that allows quick dispensing of water, paying through popular payment systems. Connected to the internet, supports monitoring, transaction tracking, and remote management. Ideal for yards, business centers, and residential areas.",
+    "button": "Order Machine"
+  },
+  "productPage": {
+    "label": "PRODUCT",
+    "heading": "Aquabox Machines – A Reliable Investment",
+    "subheading": "Our devices provide affordable and stable access to clean drinking water for everyone.",
+    "features": {
+      "heading": "What We Offer",
+      "feature1": {
+        "title": "Filtration Systems",
+        "description": "Machines using classical and innovative water filtration systems."
+      },
+      "feature2": {
+        "title": "Warranty & Reliability",
+        "description": "We provide full quality warranty on all our machines and components."
+      },
+      "feature3": {
+        "title": "Technical Support",
+        "description": "Prompt assistance and consultations on any operational issues."
+      },
+      "feature4": {
+        "title": "Personalized Approach",
+        "description": "We select solutions perfectly suited to each client's needs."
+      }
+    }
+  },
+  "career": {
+    "title": "Career at AQUABOX",
+    "subtitle": "Join our team and build the future of clean water with us.",
+    "openPositions": "Open Positions",
+    "notFound": "Job not found",
+    "responsibilities": "Responsibilities",
+    "requirements": "Requirements",
+    "conditions": "Conditions",
+    "salaryNote": "Salary is discussed during the interview",
+    "applyButton": "Apply for this position",
+    "backLink": "Back to all positions",
+    "readmore": "Read more"
+  },
+  "job": {
+    "apply": "Apply Now",
+    "description": "Description",
+    "requirements": "Requirements",
+    "location": "Location",
+    "type": "Employment Type",
+    "details": "View Details"
+  },
+  "job1": {
+    "title": "Sales Manager",
+    "type": "Full-time",
+    "location": "Tashkent, Remote",
+    "summary": "We are looking for an active and goal-oriented manager to promote our innovative water purification solutions.",
+    "responsibilities": [
+      "Actively searching for and attracting new clients (B2B and B2C).",
+      "Conducting negotiations and product presentations.",
+      "Concluding contracts and monitoring fulfillment of obligations.",
+      "Maintaining records in a CRM system.",
+      "Developing and maintaining long-term relationships with clients."
+    ],
+    "requirements": [
+      "At least 1 year of sales experience (B2B experience is a plus).",
+      "Excellent communication and negotiation skills.",
+      "Ability to work independently and as part of a team.",
+      "High level of self-organization and focus on results.",
+      "Desire to grow in the high-tech and clean water industry."
+    ]
+  },
+  "job2": {
+    "title": "Technical Support Specialist",
+    "type": "Full-time",
+    "location": "Tashkent, Uzbekistan",
+    "summary": "Join our team to provide top-notch support to users of our AQUABOX water purification systems.",
+    "responsibilities": [
+      "Consulting clients by phone and in messengers.",
+      "Diagnosing and resolving technical issues.",
+      "Creating service requests for technician visits.",
+      "Maintaining a knowledge base and writing instructions."
+    ],
+    "requirements": [
+      "At least 6 months of experience in a support role.",
+      "Excellent verbal and written communication skills.",
+      "A technical mindset and ability to learn quickly.",
+      "High level of empathy and stress resistance."
+    ]
+  },
+  "blog": {
+    "backLink": "Back to Home",
+    "title": "Innovations in Water Purification: The Future is Here",
+    "paragraph1": "Modern water purification technologies are taking a huge step forward. From membrane filtration to the use of ultraviolet light, we explore the most effective methods that provide crystal clear and safe water right in your home.",
+    "paragraph2": "In this video, our leading specialist details the operation of a reverse osmosis system and demonstrates its advantages with real-life examples. Learn how technology is changing our perception of water quality.",
+    "videoTitle": "Technology Video Review",
+    "videoPlaceholder": "Video is loading..."
+  }
+}

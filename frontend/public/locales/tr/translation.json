@@ -1,0 +1,229 @@
+{
+  "slogan": "Herkes için temiz su",
+  "nav": {
+    "about": "Hakkında",
+    "shop": "Aquabox Mağaza",
+    "career": "Kariyer",
+    "product": "Ürün",
+    "blog": "Blog"
+  },
+  "footer": {
+    "navTitle": "Navigasyon",
+    "contact": "İletişim",
+    "rights": "© 2025 AQUABOX. Tüm hakları saklıdır."
+  },
+  "hero": {
+    "badge": "Tanrı Dağları'nın ferahlığı evinizin yanında",
+    "title": {
+      "line1": "Özbekistan'ın ilk",
+      "line2": "su arıtma makinesi",
+      "line3": "üreticisi"
+    },
+    "subtitle": "Su otomatı işine düşük giriş eşiği",
+    "button": "Daha fazla bilgi"
+  },
+  "info": {
+    "title": "Aquabox, 2017'den beri Özbekistan pazarındadır.",
+    "description": "Şirketimizle, Özbekistan genelinde birçok kişi karlı su otomatı işine başladı. Bizimle kazanmaya başlayın!"
+  },
+  "features": {
+    "title": "Neden Aquabox'u seçmelisiniz?",
+    "description": "Aquabox işinin etkinliğini kanıtlayan gerçekler ve rakamlar.",
+    "marketFree": "Pazar hala boş",
+    "lowEntry": "Düşük giriş eşiği",
+    "works247": "7/24 kesintisiz çalışır",
+    "yearlyIncome": "Yıllık karlılık",
+    "avgMonthlyIncome": "Ortalama aylık gelir",
+    "profit10Machines": "10 makineden elde edilen kar",
+    "minContribution": " yatırım getirisi",
+    "creditInstallment": "%0 taksit",
+    "creditSubtitle": "Avantajlı finansman koşulları",
+    "learnMore": "Daha fazla bilgi"
+  },
+  "reliability": {
+    "title": "Güvenilirliği",
+    "highlight": "sağlamak",
+    "feature1": "Güvenilir montaj: 7 yıllık çalışma süresince tek bir makine bile çalışmayı durdurmadı.",
+    "feature2": "Makine kanıtlanmış malzemelerden yapılmıştır. Tüm parçalar kolayca değiştirilebilir.",
+    "feature3": "Her makine için 1 yıl garanti veriyoruz.",
+    "imageAlt": "Aquabox makinesinin güvenilir montajı"
+  },
+  "howToStart": {
+    "title": "Bizimle Nasıl İş Kurulur?",
+    "step1": "Danışmanlık alın",
+    "step2": "Sözleşmeyi imzalayın",
+    "step3": "Makineyi satın alın",
+    "step4": "Makineyi kurun",
+    "step5": "Kar etmeye başlayın",
+    "imageAlt": "Aquabox makinesinin güvenilir montajı"
+  },
+  "support": {
+    "title1": "Sürekli",
+    "title2": "iş desteği",
+    "text1": "Makinelerinizdeki",
+    "highlight1": "su kalitesini",
+    "text1_cont": "sürekli olarak izleyecek, filtreleri zamanında değiştirecek ve bakım sağlayacağız.",
+    "text2": "Hizmetimiz, makinelerinizi uzun yıllar boyunca",
+    "highlight2": "mükemmel durumda",
+    "text2_cont": "tutmanıza yardımcı olacaktır."
+  },
+  "waterQuality": {
+    "title1": "Su",
+    "title2": "Kalitesi",
+    "text1": "Makinelerimiz",
+    "highlight1": "10 aşamalı arıtma",
+    "text1_cont": "ve filtrelerin gerçek zamanlı takibini sağlayarak sürekli yüksek su kalitesi sunar.",
+    "text2": "Sadece bizim makinelerimiz için özel olarak geliştirilen filtreler ve iyot sayısı",
+    "highlight2": "1000 mg/g",
+    "text2_cont": "olan Hindistan cevizi kömürü kullanıyoruz — bu değer yalnızca en yüksek kaliteli küresel arıtma sistemlerinde bulunur."
+  },
+  "team": {
+    "title1": "Bizim",
+    "title2": "ekibimiz",
+    "description1": "AQUABOX'un başarısının temelinde insanlarımız var. Sadece profesyonel değil, aynı zamanda işlerinin gerçek meraklıları olan sektördeki en iyi uzmanlara sahip olmaktan gurur duyuyoruz.",
+    "highlight": "Çok samimi ve birleşik ekibimiz",
+    "description2": "inanılmaz sonuçlar elde etmemizi sağlayan ana itici güçtür.",
+    "button": "Ekibe Katıl"
+  },
+  "contact": {
+    "title": "Sorularınız mı var?",
+    "subtitle": "Ücretsiz danışmanlık talep edin",
+    "selectCategory": "Bir kategori seçin:",
+    "forClients": "Müşteriler için",
+    "forPartners": "Ortaklar için",
+    "name": "İsim",
+    "namePlaceholder": "Adınız",
+    "city": "Şehir",
+    "cityPlaceholder": "Taşkent",
+    "cityDefault": "Taşkent",
+    "phone": "Telefon",
+    "phonePlaceholder": "XX XXX XX XX",
+    "comment": "Yorum",
+    "commentPlaceholder": "Yorumunuzu girin",
+    "sendButton": "Gönder",
+    "successMessage": "Mesajınız başarıyla gönderildi ✅"
+  },
+  "articles": {
+    "sectionTitle": "Faydalı Makaleler",
+    "viewAll": "Tümünü Gör",
+    "items": [
+      {
+        "date": "29.02.2025",
+        "title": "Aquabox Makinesinden Gelen Suyun Faydaları",
+        "excerpt": "Aquabox makinesinden gelen su, sağlıklı bir yaşam tarzını sürdürmeye yardımcı olan bir saflık ve tazelik kaynağıdır. Özel filtreleme ve arıtma sayesinde Aquabox suyu, faydalı minerallerle zenginleştirilmiştir ve günlük tüketim için mükemmeldir.",
+        "link": "#"
+      }
+    ]
+  },
+  "products": {
+    "rs27": {
+      "title": "Su Sebili RS-27",
+      "year": "2025 Yılı",
+      "description": "Vandallara karşı dayanıklı kasada su dağıtım ve arıtma cihazı."
+    },
+    "rs28": {
+      "title": "Su Sebili RS-28",
+      "year": "2025 Yılı",
+      "description": "Kapalı arıtma sistemli kompakt su otomatı."
+    },
+    "buttonDetails": "Detaylar"
+  },
+  "serviceProducts": {
+    "title": "Hizmet Ürünleri",
+    "link": "Tümünü gör →",
+    "productName": "Aquabox-2024",
+    "description": "Akıllı su otomatı — popüler ödeme sistemleri aracılığıyla ödeme yaparak hızlı su dağıtımına olanak tanıyan otomatik bir cihaz. İnternete bağlı, izleme, işlem takibi ve uzaktan yönetimi destekler. Avlular, iş merkezleri ve yerleşim alanları için idealdir.",
+    "button": "Makine Sipariş Et"
+  },
+  "productPage": {
+    "label": "ÜRÜN",
+    "heading": "Aquabox Makineleri – Güvenilir Bir Yatırım",
+    "subheading": "Cihazlarımız herkes için uygun fiyatlı ve istikrarlı temiz içme suyuna erişim sağlar.",
+    "features": {
+      "heading": "Ne Sunuyoruz",
+      "feature1": {
+        "title": "Filtreleme Sistemleri",
+        "description": "Klasik ve yenilikçi su filtreleme sistemlerini kullanan makineler."
+      },
+      "feature2": {
+        "title": "Garanti ve Güvenilirlik",
+        "description": "Tüm makinelerimiz ve bileşenlerimiz için tam kalite garantisi veriyoruz."
+      },
+      "feature3": {
+        "title": "Teknik Destek",
+        "description": "Her türlü operasyonel konuda hızlı yardım ve danışmanlık."
+      },
+      "feature4": {
+        "title": "Kişiselleştirilmiş Yaklaşım",
+        "description": "Her müşterinin ihtiyaçlarına mükemmel şekilde uyan çözümler seçiyoruz."
+      }
+    }
+  },
+  "career": {
+    "title": "AQUABOX'ta Kariyer",
+    "subtitle": "Ekibimize katılın ve temiz suyun geleceğini bizimle birlikte inşa edin.",
+    "openPositions": "Açık Pozisyonlar",
+    "notFound": "İş bulunamadı",
+    "responsibilities": "Sorumluluklar",
+    "requirements": "Gereksinimler",
+    "conditions": "Koşullar",
+    "salaryNote": "Maaş görüşme sırasında konuşulur",
+    "applyButton": "Bu pozisyona başvur",
+    "backLink": "Tüm pozisyonlara geri dön",
+    "readmore": "Devamını oku"
+  },
+  "job": {
+    "apply": "Şimdi Başvur",
+    "description": "Açıklama",
+    "requirements": "Gereksinimler",
+    "location": "Konum",
+    "type": "Çalışma Şekli",
+    "details": "Detayları Görüntüle"
+  },
+  "job1": {
+    "title": "Satış Müdürü",
+    "type": "Tam zamanlı",
+    "location": "Taşkent, Uzaktan",
+    "summary": "Yenilikçi su arıtma çözümlerimizi tanıtmak için aktif ve hedef odaklı bir yönetici arıyoruz.",
+    "responsibilities": [
+      "Aktif olarak yeni müşteriler aramak ve çekmek (B2B ve B2C).",
+      "Müzakereler ve ürün sunumları yapmak.",
+      "Sözleşmeler yapmak ve yükümlülüklerin yerine getirilmesini izlemek.",
+      "Bir CRM sisteminde kayıt tutmak.",
+      "Müşterilerle uzun vadeli ilişkiler geliştirmek ve sürdürmek."
+    ],
+    "requirements": [
+      "En az 1 yıl satış deneyimi (B2B deneyimi bir artıdır).",
+      "Mükemmel iletişim ve müzakere becerileri.",
+      "Bağımsız ve bir ekibin parçası olarak çalışabilme yeteneği.",
+      "Yüksek düzeyde öz-organizasyon ve sonuçlara odaklanma.",
+      "Yüksek teknoloji ve temiz su endüstrisinde büyüme arzusu."
+    ]
+  },
+  "job2": {
+    "title": "Teknik Destek Uzmanı",
+    "type": "Tam zamanlı",
+    "location": "Taşkent, Özbekistan",
+    "summary": "AQUABOX su arıtma sistemlerimizin kullanıcılarına birinci sınıf destek sağlamak için ekibimize katılın.",
+    "responsibilities": [
+      "Müşterilere telefonla ve mesajlaşma uygulamalarıyla danışmanlık yapmak.",
+      "Teknik sorunları teşhis etmek ve çözmek.",
+      "Teknisyen ziyaretleri için servis talepleri oluşturmak.",
+      "Bir bilgi tabanını sürdürmek ve talimatlar yazmak."
+    ],
+    "requirements": [
+      "Bir destek rolünde en az 6 ay deneyim.",
+      "Mükemmel sözlü ve yazılı iletişim becerileri.",
+      "Teknik bir zihniyet ve hızlı öğrenme yeteneği.",
+      "Yüksek düzeyde empati ve stres direnci."
+    ]
+  },
+  "blog": {
+    "backLink": "Ana Sayfaya Dön",
+    "title": "Su Arıtımında Yenilikler: Gelecek Burada",
+    "paragraph1": "Modern su arıtma teknolojileri büyük bir adım atıyor. Membran filtrasyonundan ultraviyole ışık kullanımına kadar, evinizde kristal berraklığında ve güvenli su sağlayan en etkili yöntemleri araştırıyoruz.",
+    "paragraph2": "Bu videoda, önde gelen uzmanımız ters osmoz sisteminin çalışmasını detaylandırıyor ve gerçek hayattan örneklerle avantajlarını gösteriyor. Teknolojinin su kalitesi algımızı nasıl değiştirdiğini öğrenin.",
+    "videoTitle": "Teknoloji Video İncelemesi",
+    "videoPlaceholder": "Video yükleniyor..."
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "slogan": "Har kim uchun toza suv",
+  "nav": {
+    "about": "Kompaniya haqida",
+    "shop": "Aquabox Do'koni",
+    "career": "Karyera",
+    "product": "Mahsulot",
+    "blog": "Blog"
+  },
+  "footer": {
+    "navTitle": "Navigatsiya",
+    "contact": "Kontaktlar",
+    "rights": "© 2025 AQUABOX. Barcha huquqlar himoyalangan."
+  },
+  "hero": {
+    "badge": "Tyanshan salqinligi uyingiz yaqinida",
+    "title": {
+      "line1": "O‘zbekistondagi birinchi",
+      "line2": "suv tozalash avtomatlari",
+      "line3": "ishlab chiqaruvchisi"
+    },
+    "subtitle": "Suv vending biznesiga kirish ostonasi past",
+    "button": "Batafsil ma'lumot"
+  },
+  "info": {
+    "title": "Aquabox O'zbekiston bozorida 2017 yildan beri faoliyat yuritadi.",
+    "description": "Kompaniyamiz yordamida O'zbekiston bo'ylab ko'plab odamlar o'zlarining daromadli suv sotish biznesini boshladilar. Biz bilan daromad olishni boshlang!"
+  },
+  "features": {
+    "title": "Nima uchun Aquabox'ni tanlashadi",
+    "description": "Aquabox biznesining samaradorligini isbotlovchi faktlar va raqamlar.",
+    "marketFree": "Bozorning hali bo'sh",
+    "lowEntry": "Kirish ostonasi past",
+    "works247": "24/7 to'xtovsiz ishlaydi",
+    "yearlyIncome": "Yillik daromadlilik",
+    "avgMonthlyIncome": "O'rtacha oylik daromad",
+    "profit10Machines": "10 ta avtomatdan olinadigan foyda",
+    "minContribution": "sarmoyani qoplash",
+    "creditInstallment": "0% bo'lib to'lash",
+    "creditSubtitle": "Qulay moliyalashtirish shartlari",
+    "learnMore": "Batafsil ma'lumot"
+  },
+  "reliability": {
+    "title": "Ishonchlilikni",
+    "highlight": "ta'minlash",
+    "feature1": "Ishonchli yig'ish: 7 yillik faoliyat davomida birorta ham avtomat ishdan chiqmagan.",
+    "feature2": "Avtomat sinalgan materiallardan tayyorlangan. Barcha qismlari oson almashtiriladi.",
+    "feature3": "Har bir avtomat uchun 1 yillik kafolat beramiz.",
+    "imageAlt": "Aquabox avtomatining ishonchli yig'ilishi"
+  },
+  "howToStart": {
+    "title": "Biz bilan biznesni qanday boshlash kerak",
+    "step1": "Maslahat oling",
+    "step2": "Shartnomani imzolang",
+    "step3": "Avtomatni sotib oling",
+    "step4": "Avtomatni o'rnating",
+    "step5": "Foyda olishni boshlang",
+    "imageAlt": "Aquabox avtomatining ishonchli yig'ilishi"
+  },
+  "support": {
+    "title1": "Doimiy",
+    "title2": "biznesni qo'llab-quvvatlash",
+    "text1": "Biz sizning avtomatlaringizdagi",
+    "highlight1": "suv sifatini",
+    "text1_cont": "doimiy nazorat qilamiz, shuningdek filtrlarni o'z vaqtida almashtiramiz va texnik xizmat ko'rsatamiz.",
+    "text2": "Bizning xizmatimiz sizning avtomatlaringizni ko'p yillar davomida",
+    "highlight2": "mukammal holatda",
+    "text2_cont": "saqlashga yordam beradi."
+  },
+  "waterQuality": {
+    "title1": "Suv",
+    "title2": "Sifati",
+    "text1": "Bizning avtomatlarimiz",
+    "highlight1": "10 bosqichli tozalash tizimi",
+    "text1_cont": "bilan jihozlangan bo‘lib, filtrlarning holati real vaqt rejimida kuzatiladi.",
+    "text2": "Faqat bizda O‘zbekistonda",
+    "highlight2": "maxsus kokos ko‘miri filtrlari (yod soni 1000 mg/g)"
+  },
+  "team": {
+    "title1": "Bizning",
+    "title2": "jamoamiz",
+    "description1": "AQUABOX muvaffaqiyatining markazida bizning odamlarimiz turadi. Biz o'z sohasining shunchaki professionallari emas, balki haqiqiy ishqibozlari bo'lgan eng yaxshi mutaxassislar bilan faxrlanamiz.",
+    "highlight": "Bizning juda ahil va jipslashgan jamoamiz",
+    "description2": "aqlbovar qilmas natijalarga erishishimizga imkon beradigan asosiy harakatlantiruvchi kuchdir.",
+    "button": "Jamoaga qo'shilish"
+  },
+  "contact": {
+    "title": "Savollaringiz bormi?",
+    "subtitle": "Bepul maslahat uchun so'rov qoldiring",
+    "selectCategory": "Kategoriyani tanlang:",
+    "forClients": "Mijozlar uchun",
+    "forPartners": "Hamkorlar uchun",
+    "name": "Ism",
+    "namePlaceholder": "Ismingiz",
+    "city": "Shahar",
+    "cityPlaceholder": "Toshkent",
+    "cityDefault": "Toshkent",
+    "phone": "Telefon",
+    "phonePlaceholder": "XX XXX XX XX",
+    "comment": "Izoh",
+    "commentPlaceholder": "Izohingizni kiriting",
+    "sendButton": "Yuborish",
+    "successMessage": "Sizning xabaringiz muvaffaqiyatli yuborildi ✅"
+  },
+  "articles": {
+    "sectionTitle": "Foydali maqolalar",
+    "viewAll": "Barchasini ko'rish",
+    "items": [
+      {
+        "date": "29.02.2025",
+        "title": "Aquabox avtomatidan olingan suvning foydasi",
+        "excerpt": "Aquabox avtomatidan olingan suv - bu sog'lom turmush tarzini saqlashga yordam beradigan tozalik va yangilik manbai. Maxsus filtrlash va tozalash tufayli Aquabox suvi foydali minerallar bilan boyitilgan va kundalik iste'mol uchun idealdir.",
+        "link": "#"
+      }
+    ]
+  },
+  "products": {
+    "rs27": {
+      "title": "Suv tarqatuvchi RS-27",
+      "year": "2025 yil",
+      "description": "Vandalizmga qarshi korpusda suv quyish va tozalash qurilmasi."
+    },
+    "rs28": {
+      "title": "Suv tarqatuvchi RS-28",
+      "year": "2025 yil",
+      "description": "Yopiq tozalash tizimiga ega ixcham vending avtomati."
+    },
+    "buttonDetails": "Batafsil"
+  },
+  "serviceProducts": {
+    "title": "Xizmat mahsulotlari",
+    "link": "Barchasini ko'rish →",
+    "productName": "Aquabox-2024",
+    "description": "Aqlli suv vending apparati — mashhur to'lov tizimlari orqali to'lov qilib, suvni tezda quyib olish imkonini beruvchi avtomatlashtirilgan qurilma. Internetga ulangan, monitoring, tranzaktsiyalarni kuzatish va masofadan boshqarishni qo'llab-quvvatlaydi. Hovlilar, biznes markazlari va turar-joy majmualari uchun ideal.",
+    "button": "Apparatga buyurtma berish"
+  },
+  "productPage": {
+    "label": "MAHSULOT",
+    "heading": "Aquabox Avtomatlari – Ishonchli Sarmoya",
+    "subheading": "Bizning qurilmalarimiz hamma uchun arzon va barqaror toza ichimlik suvidan foydalanishni ta'minlaydi.",
+    "features": {
+      "heading": "Biz nimani taklif qilamiz",
+      "feature1": {
+        "title": "Filtrlash tizimlari",
+        "description": "Klassik va innovatsion suv filtrlash tizimlaridan foydalanadigan avtomatlar."
+      },
+      "feature2": {
+        "title": "Kafolat va ishonchlilik",
+        "description": "Barcha avtomatlarimiz va ehtiyot qismlarimiz uchun to'liq sifat kafolatini taqdim etamiz."
+      },
+      "feature3": {
+        "title": "Texnik qo'llab-quvvatlash",
+        "description": "Har qanday foydalanish masalalari bo'yicha tezkor yordam va maslahatlar."
+      },
+      "feature4": {
+        "title": "Shaxsiy yondashuv",
+        "description": "Har bir mijozning ehtiyojlariga mukammal darajada mos keladigan yechimlarni tanlaymiz."
+      }
+    }
+  },
+  "career": {
+    "title": "AQUABOX'da Karyera",
+    "subtitle": "Jamoamizga qo'shiling va biz bilan birga toza suv kelajagini quring.",
+    "openPositions": "Ochiq vakansiyalar",
+    "notFound": "Vakansiya topilmadi",
+    "responsibilities": "Majburiyatlar",
+    "requirements": "Talablar",
+    "conditions": "Shartlar",
+    "salaryNote": "Maosh suhbat davomida muhokama qilinadi",
+    "applyButton": "Ushbu lavozimga ariza berish",
+    "backLink": "Barcha vakansiyalarga qaytish",
+    "readmore": "Batafsil o'qish"
+  },
+  "job": {
+    "apply": "Ariza berish",
+    "description": "Tavsif",
+    "requirements": "Talablar",
+    "location": "Joylashuv",
+    "type": "Bandlik turi",
+    "details": "Batafsil ko'rish"
+  },
+  "job1": {
+    "title": "Sotuv bo'yicha menejer",
+    "type": "To'liq bandlik",
+    "location": "Toshkent, Masofaviy",
+    "summary": "Biz innovatsion suv tozalash yechimlarimizni ilgari surish uchun faol va maqsadga intiluvchan menejerni qidirmoqdamiz.",
+    "responsibilities": [
+      "Yangi mijozlarni faol izlash va jalb qilish (B2B va B2C).",
+      "Muzokaralar o'tkazish va mahsulot taqdimotlari.",
+      "Shartnomalar tuzish va majburiyatlarning bajarilishini nazorat qilish.",
+      "CRM tizimida hisobot yuritish.",
+      "Mijozlar bilan uzoq muddatli munosabatlarni rivojlantirish va qo'llab-quvvatlash."
+    ],
+    "requirements": [
+      "Sotuv sohasida kamida 1 yillik tajriba (B2B tajribasi afzallik hisoblanadi).",
+      "A'lo darajadagi muloqot va muzokara olib borish ko'nikmalari.",
+      "Mustaqil va jamoada ishlash qobiliyati.",
+      "Yuqori darajadagi o'zini o'zi tashkil etish va natijaga yo'naltirilganlik.",
+      "Yuqori texnologiyalar va toza suv sohasida rivojlanish istagi."
+    ]
+  },
+  "job2": {
+    "title": "Texnik qo'llab-quvvatlash mutaxassisi",
+    "type": "To'liq bandlik",
+    "location": "Toshkent, O'zbekiston",
+    "summary": "AQUABOX suv tozalash tizimlarimiz foydalanuvchilariga yuqori darajadagi yordam ko'rsatish uchun jamoamizga qo'shiling.",
+    "responsibilities": [
+      "Mijozlarga telefon va messenjerlar orqali maslahat berish.",
+      "Texnik muammolarni diagnostika qilish va hal etish.",
+      "Ustaning tashrifi uchun xizmat so'rovlarini yaratish.",
+      "Bilimlar bazasini yuritish va yo'riqnomalar yozish."
+    ],
+    "requirements": [
+      "Qo'llab-quvvatlash sohasida kamida 6 oylik tajriba.",
+      "A'lo darajadagi og'zaki va yozma muloqot ko'nikmalari.",
+      "Texnik fikrlash qobiliyati va tez o'rganish.",
+      "Yuqori darajadagi empatiya va stressga chidamlilik."
+    ]
+  },
+  "blog": {
+    "backLink": "Bosh sahifaga",
+    "title": "Suv tozalashdagi innovatsiyalar: kelajak shu yerda",
+    "paragraph1": "Zamonaviy suv tozalash texnologiyalari katta qadam tashlamoqda. Membranali filtrlashdan tortib ultrabinafsha nurlaridan foydalanishgacha – biz sizning uyingizda tiniq va xavfsiz suvni ta'minlaydigan eng samarali usullarni o'rganamiz.",
+    "paragraph2": "Ushbu videoda bizning yetakchi mutaxassisimiz teskari osmos tizimining ishlashi haqida batafsil ma'lumot beradi va uning afzalliklarini real misollar orqali namoyish etadi. Texnologiyalar suv sifati haqidagi tasavvurlarimizni qanday o'zgartirayotganini bilib oling.",
+    "videoTitle": "Texnologiya video sharhi",
+    "videoPlaceholder": "Video yuklanmoqda..."
+  }
+}
